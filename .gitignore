@@ -4,3 +4,5 @@
 
 /.vs
 /voice-agent/.vs/voice-agent
+/voice-agent/bin
+/voice-agent/obj
