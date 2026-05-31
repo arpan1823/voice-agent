@@ -1,1 +1,0 @@
-C:\ARPAN\Professional\Projects\GitHub\voice-agent\voice-agent\voice-agent.csproj;x64

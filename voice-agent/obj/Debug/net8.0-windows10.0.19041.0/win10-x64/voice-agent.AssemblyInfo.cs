@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("voice-agent")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+86d91ee2d1e7c3eb690a464995e6a6bf79b9d656")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+2f754ba59742829cd4d7da12d695e0750da21752")]
 [assembly: System.Reflection.AssemblyProductAttribute("voice-agent")]
 [assembly: System.Reflection.AssemblyTitleAttribute("voice-agent")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
